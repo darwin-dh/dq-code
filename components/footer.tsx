@@ -51,6 +51,7 @@ export function Footer() {
                   </a>
                 </li>
                 <li className="flex min-h-9 items-center">Quito, Ecuador</li>
+                <li className="flex min-h-9 items-center">dqcode3@gmail.com</li>
               </ul>
             </div>
           </div>
