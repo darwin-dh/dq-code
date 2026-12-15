@@ -16,9 +16,9 @@ export default function Home() {
           <Hero />
           <SriTools />
         </ToolsProvider>
+        <DayTimeline />
         <Solutions />
         <Projects />
-        <DayTimeline />
       </main>
       <Footer />
     </>
